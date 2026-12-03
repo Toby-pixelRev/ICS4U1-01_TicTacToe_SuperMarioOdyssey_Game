@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31624.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ICS4U1-01_SuperMarioOdyssey_TicTacToe", "ICS4U1-01_SuperMarioOdyssey_TicTacToe\ICS4U1-01_SuperMarioOdyssey_TicTacToe.csproj", "{1657744B-CCF7-47BA-A9B6-840C118EDC0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1657744B-CCF7-47BA-A9B6-840C118EDC0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1657744B-CCF7-47BA-A9B6-840C118EDC0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1657744B-CCF7-47BA-A9B6-840C118EDC0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1657744B-CCF7-47BA-A9B6-840C118EDC0F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81646283-42BC-420C-B79E-9D2201422DBC}
+	EndGlobalSection
+EndGlobal
